@@ -1,6 +1,3 @@
-const dominoesHard = [[1, 2],[1, 1],[4, 1],[3, 3],[6, 1],[5,5],[2,4]]
-const dominoes = dominoesHard
-
 export function countDoubleNumbers(dominoes:number[][]){
     let count = 0
     for (let i of dominoes){
